@@ -1,0 +1,4 @@
+{
+  "title": "agent Read Heartbeat Task Execution",
+  "job": "Read the file at config/HEARTBEAT.md and complete the tasks described there."
+}
